@@ -1,34 +1,23 @@
 Welcome to the ZSUMMER_11X wiki!  
   
 # introduction:  
-ZSUMMER_11X是一款C++ 跨平台的 高性能的 轻量级的网络底层库, 支持TCP, UDP, 拥有完善的定时器机制与日志系统.  
-ZSUMMER_11X is a cross-platform C++ high performance lightweight network library.  
-# feature:   
+zsummer_11x是一款C++ 跨平台的 高性能的 轻量级的网络底层库, 支持TCP, UDP, 拥有完善的定时器机制与日志系统.    
+zsummer_11x相较于zsummer来说, 使用function+bind来代替原先的抽象类接口, 让库的使用更简洁灵活. 使用shared_ptr来控制对象的生命周期让代码在流程上更为简约.  
+
+# 优点:    
 MIT开源 代码可以任意使用在任何场合.  
-MIT source code can be used in any occasions.  
-  
-纯原生 不依赖任何第三方库, C++11x标准.  
-does not rely on any third party libraries  
-  
-所有代码全手工打造, 代码简洁清爽 每一句都经过仔细斟酌, 结构清晰顺畅, 命名规范易读, 性能稳定强大 .  
-All of the code is all hand-made, code simple and refreshing every word carefully, structure is clear and smooth, easy name specification, performance is stable and powerful.  
-  
-使用EPOLL/IOCP纯手工实现,采用优雅简洁的设计模式, 跨LINUX/WINDOWS 32/64平台并且拥有极佳的性能.  
-Realize the use of EPOLL/IOCP manual, use design pattern elegant, across the LINUX/WINDOWS 32/64 platform and almost no loss of any property.  
-  
-上层接口采用规范的proactor一致的接口设计, 轻松应对绝大多数服务端的使用场景. 
-        包括高并发高吞吐要求的前端 以及后端DB代理服务 逻辑业务服务等等.  
-The upper interface with interface design specification of Proactor consistent, easy to deal with the vast majority of server usage scenarios.  
-        High throughput requirements including high concurrent front and rear DB agent service logic service and so on.  
-  
-每个IOSERVER都可以无限制挂靠的connecter角色, accepter角色与clienter角色 充分发挥多核性能.  
-Each IOSERVER can limit the link the role of connecter, accepter and clienter role into full play the role of multi-core performance.  
-
-完全异步的接口设计 排除业务逻辑中可能存在的底层重入问题  
-Interface design fully asynchronous rule out the possibility of the underlying problem of re-entry business logic.   
+纯原生 不依赖任何第三方库.  
+使用EPOLL/IOCP纯手工实现,采用优雅简洁的设计, 跨LINUX/WINDOWS 32/64平台并且拥有极佳的性能.   
+规范的proactor一致的接口设计, 灵活适应绝大多数服务端的使用场景, 包括不仅限于高并发,高吞吐情境, 游戏后端,游戏前端, web Server, IM server等.   
+每个IOSERVER都可以无限制挂靠的connecter角色, accepter角色与clienter角色 充分应对各种复杂的网络使用场景并充分发挥多核性能.    
+完全异步的接口设计.  
   
 
+#编译需求  
+windows下VS2012或者以上版本  
+linux下g++4.7或者以上版本.  
 
+#编译方法  
 # build server & client  
 in linux:   
 cd zsummer_11x/example  
@@ -37,11 +26,10 @@ make
 
 in windows:  
 cd zsummer_11x/example  
-use vs2010 open  zsummer.sln  
+use vs2012 open  zsummer.sln  
 
 
 # auther: 张亚伟 YaweiZhang  
-QQ Group: 19811947  
 Web Site: www.zsummer.net  
 mail: yawei_zhang@foxmail.com  
 github: https://github.com/zsummer
