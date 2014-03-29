@@ -49,10 +49,10 @@ cd zsummer_11x/example/
 compile zsummer_11x.sln    
 ### runing tcpTest server   
 cd zsummer_11x/example/bin/  
-tcpTest_d 0.0.0.0 81  
+tcpTest_win32d.exe 0.0.0.0 81  
 ### runing tcpTest client   
 cd zsummer_11x/example/bin/   
-tcpTest_d 127.0.0.1 81 1 1  
+tcpTest_win32d.exe 127.0.0.1 81 1 1  
 
  
 
