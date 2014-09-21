@@ -3,12 +3,8 @@ Welcome to the zsummerX wiki!
 # introduction:  
 zsummerX 是一款C++ 跨平台的 高性能的 轻量级的网络底层库.  
 
-zsummerX 有三套底层实现, 提供给用户的是一套proactor的简洁接口.  
-底层分别是  
-linux下的 epoll LT,   
-windows下的IOCP,  
-这两套实现为高性能高并发的服务器实现方案. 
-针对其他特殊系统的第三种实现是select, 支持 android/iOS/wp8/mac OSX/其他的嵌入式设备 .
+zsummerX 使用EPOLL/IOCP/SELECT为底层实现, 提供给用户的是一套简洁的proactor接口.  
+zsummerX 支持windows/linux/mac/android/iOS等操作系统.  
 
 zsummerX 支持TCP, UDP, 拥有完善的定时器机制与日志系统, 并提供一个使用二进制协议封包的frame实现, 仅仅通过几行代码就可以实现出一套从客户端到服务端的完整服务器的网络功能.  
 
@@ -65,8 +61,11 @@ tcpTest_win32d.exe 0.0.0.0 81
 cd zsummerX/example/bin/   
 tcpTest_win32d.exe 127.0.0.1 81 1 1  
 
- 
-
+#compile in mac  
+### build   
+cd zsummerX/  
+cmake . -DZSUMMER_MAC  
+make  
 
 # auther: YaweiZhang  
 Web Site: www.zsummer.net  
