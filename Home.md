@@ -61,10 +61,16 @@ tcpTest_win32d.exe 0.0.0.0 81
 cd zsummerX/example/bin/   
 tcpTest_win32d.exe 127.0.0.1 81 1 1  
 
-#compile in mac  
+#compile in mac iOS  
 ### build   
 cd zsummerX/  
 cmake . -DZSUMMER_MAC  
+make  
+
+#compile in android or other  
+### build   
+cd zsummerX/  
+cmake . -DZSUMMER_USE_SELECT  
 make  
 
 # auther: YaweiZhang  
